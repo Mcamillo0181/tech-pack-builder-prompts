@@ -50,7 +50,7 @@ Nothing needs to be saved between visits. If the page is refreshed, the session 
 
 ## 4. Response format (added for the app)
 
-Use the gemini-3.8-flash model, the same model the instructions were tested on, with Gemini structured output. Every AI response must be JSON in this shape:
+Use the gemini-3.8-flash model, the same model the instructions were tested on, with Gemini structured output. (Update after Cycle 5: the published app was switched to gemini-3.5-flash-lite with thinking level Medium because of the free tier limit of 20 requests per day, and retries on quota errors were turned off.) Every AI response must be JSON in this shape:
 
 ```json
 {
