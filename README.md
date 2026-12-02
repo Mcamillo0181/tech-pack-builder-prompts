@@ -4,7 +4,7 @@ Tech Pack Builder is an AI app that helps owners of small streetwear and casualw
 
 It supports five garments: tees, long sleeves, hoodies, sweatpants and pants.
 
-I built this for my ARIN 121 final project at Queen's University. This repository holds the prompt development. The app code is in a separate repository.
+Matt and Thomas Riley built this for our ARIN 121 final project at Queen's University. This repository holds the prompt development. The app code is in a separate repository.
 
 ## Links
 
@@ -15,14 +15,14 @@ I built this for my ARIN 121 final project at Queen's University. This repositor
 
 | File | What it is |
 |---|---|
-| `system-prompt-initial.md` | The first system prompt, written from my application design before any testing |
+| `system-prompt-initial.md` | The first system prompt,written from our application design |
 | `system-prompt-cycle-1.md` | Brand name added as a required input so it's handled the same way every time |
 | `system-prompt-cycle-2.md` | Guardrail so the assistant stops inventing specs and labelling them as defaults |
 | `system-prompt-cycle-3.md` | Review step split into problems that must be fixed and ones that can wait, with a contrastive example |
 | `system-prompt-cycle-4.md` | Exact tolerance listed for every point of measure so results stay consistent between runs. This is the final tested prompt |
 | `build-prompt.md` | The prompt used in Google AI Studio Build to create the app. It describes the interface and workflow and includes the Cycle 4 system prompt as the AI's instructions |
 
-Each system prompt file is the full prompt at that stage, not just the change. The tests, observations and reasons behind each change are explained in my project workbook.
+Each system prompt file is the full prompt at that stage, not just the change. The tests, observations and reasons behind each change are explained in our project workbook.
 
 ## Model and settings
 
