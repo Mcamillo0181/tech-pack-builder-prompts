@@ -8,7 +8,7 @@ I built this for my ARIN 121 final project at Queen's University. This repositor
 
 ## Links
 
-- Published app: [add link after publishing]
+- Published app: https://tech-pack-builder.ai.studio 
 - App code: https://github.com/Mcamillo0181/tech-pack-builder-build
 
 ## Files
@@ -26,4 +26,4 @@ Each system prompt file is the full prompt at that stage, not just the change. T
 
 ## Model and settings
 
-Developed and tested in Google AI Studio Playground with Gemini 3.8 Flash, thinking level Medium, code execution on and Grounding with Google Search on.
+Developed and tested in Google AI Studio Playground with Gemini 3.8 Flash, thinking level Medium, code execution on and Grounding with Google Search on. The published Build app runs on Gemini 3.5 Flash Lite (gemini-3.5-flash-lite) with thinking level Medium, because Gemini 3.8 Flash only allows 20 requests per day on the free tier (Cycle 5)
