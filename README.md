@@ -4,7 +4,7 @@ Tech Pack Builder is an AI app that helps owners of small streetwear and casualw
 
 It supports five garments: tees, long sleeves, hoodies, sweatpants and pants.
 
-Matt and Thomas Riley built this for our ARIN 121 final project at Queen's University. This repository holds the prompt development. The app code is in a separate repository.
+Matt and Thomas built this for our ARIN 121 final project at Queen's University. This repository holds the prompt development. The app code is in a separate repository.
 
 ## Links
 
